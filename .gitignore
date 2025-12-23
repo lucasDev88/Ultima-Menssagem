@@ -1,0 +1,15 @@
+# Project place file
+/Ultima Menssagem - By Lucas.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+aftman.toml
+rokit.toml
+selene.toml
+wally.lock
+wally.toml
+Packages
+ServerPackages
